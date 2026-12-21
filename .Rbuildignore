@@ -4,4 +4,5 @@
 ^_pkgdown\.yml$
 ^docs$
 ^\.github$
-^LICENSE$
+^pkgdown$
+^cran-comments\.md$

@@ -1,5 +1,5 @@
 Package: dicomtk.fl
-Title: Federated Learning, Trusted Third-Party Custody, and Differential Privacy for 'DICOM'
+Title: Federated Learning and Differential Privacy for 'DICOM'
 Version: 0.1.0
 Authors@R: c(
     person("Yee How", "Lau", email = "lauyeehow1986@gmail.com",
@@ -14,7 +14,7 @@ Description: Federated learning and trusted third-party ('TTP') custody
     k-anonymity suppression, site-package exporters for 'Flower', 'NVIDIA FLARE',
     and 'OpenFL', and cryptographic 'site_admin' outbound approval gating.
 License: GPL (>= 2)
-URL: https://lauyeehow1986-hub.github.io/dicomtk.fl,
+URL: https://lauyeehow1986-hub.github.io/dicomtk.fl/,
     https://github.com/lauyeehow1986-hub/dicomtk.fl
 BugReports: https://github.com/lauyeehow1986-hub/dicomtk.fl/issues
 Depends:
@@ -39,3 +39,4 @@ VignetteBuilder: knitr
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Config/testthat/edition: 3

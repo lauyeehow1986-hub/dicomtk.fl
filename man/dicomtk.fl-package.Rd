@@ -4,14 +4,16 @@
 \name{dicomtk.fl-package}
 \alias{dicomtk.fl}
 \alias{dicomtk.fl-package}
-\title{dicomtk.fl: Federated Learning, Trusted Third-Party Custody, and Differential Privacy for 'DICOM'}
+\title{dicomtk.fl: Federated Learning and Differential Privacy for 'DICOM'}
 \description{
+\if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
+
 Federated learning and trusted third-party ('TTP') custody satellite for 'dicomtk'. Provides 'Mainzelliste' REST client integration with offline fallback, polymorphic encryption and pseudonymisation ('PEP') for cross-project unlinkability, hardened Bloom-filter privacy-preserving record linkage ('PPRL') with randomized response bit-flipping and balanced padding, (epsilon, delta)-differential privacy ('DP') federated statistics with a formal privacy budget accountant and minimum-cell k-anonymity suppression, site-package exporters for 'Flower', 'NVIDIA FLARE', and 'OpenFL', and cryptographic 'site_admin' outbound approval gating.
 }
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://lauyeehow1986-hub.github.io/dicomtk.fl}
+  \item \url{https://lauyeehow1986-hub.github.io/dicomtk.fl/}
   \item \url{https://github.com/lauyeehow1986-hub/dicomtk.fl}
   \item Report bugs at \url{https://github.com/lauyeehow1986-hub/dicomtk.fl/issues}
 }
