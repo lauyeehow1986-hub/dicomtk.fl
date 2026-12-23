@@ -29,7 +29,7 @@ Imports:
     stats,
     utils
 Suggests:
-    dicomtk (>= 0.6.0),
+    dicomtk (>= 0.7.0),
     dicomtk.server (>= 1.0.0),
     testthat (>= 3.0.0),
     withr,
